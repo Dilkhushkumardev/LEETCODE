@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1895-largest-magic-square](https://github.com/Dilkhush-30/LEETCODE/tree/master/1895-largest-magic-square) |
 | [1929-concatenation-of-array](https://github.com/Dilkhush-30/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dilkhush-30/LEETCODE/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dilkhush-30/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Dilkhush-30/LEETCODE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Dilkhush-30/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/Dilkhush-30/LEETCODE/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -401,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Dilkhush-30/LEETCODE/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/Dilkhush-30/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dilkhush-30/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Dilkhush-30/LEETCODE/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dilkhush-30/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Dilkhush-30/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/Dilkhush-30/LEETCODE/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1895-largest-magic-square](https://github.com/Dilkhush-30/LEETCODE/tree/master/1895-largest-magic-square) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dilkhush-30/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Dilkhush-30/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/Dilkhush-30/LEETCODE/tree/master/3651-minimum-cost-path-with-teleportations) |
 ## Geometry
